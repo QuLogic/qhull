@@ -1145,7 +1145,7 @@ boolT qh_checklists(qhT *qh, facetT *facetlist) {
       vertex->visitid= qh->vertex_visit;
       if (vertex->previous != previousvertex) {
         qh_fprintf(qh, qh->ferr, 6427, "qhull internal error (qh_checklists): expecting v%d.previous == v%d.  Got v%d\n",
-              vertex->id, previousvertex->id, getid_(vertex->previous));
+              vertex->id, getid_(previousvertex), getid_(vertex->previous));
         waserror= True;
         errorvertex= vertex;
       }
